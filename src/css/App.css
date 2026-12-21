@@ -1,0 +1,28 @@
+nav {
+  background-color: rgb(83, 172, 117);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 10px 50px;
+  font-size: 24px;
+  margin: 0px !important;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+}
+
+nav a {
+    text-decoration: none !important;
+    color: white;
+}
+
+footer {
+  align-self: last baseline;
+  display: grid;
+  text-align: center;
+}
+
+#content {
+  min-height: 100vh;
+  margin: 20px;
+}
