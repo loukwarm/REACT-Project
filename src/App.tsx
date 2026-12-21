@@ -4,8 +4,11 @@ import { Routes, Route } from "react-router-dom";
 import { Outlet } from "react-router";
 import { NavLink } from 'react-router';
 
-import { Home } from './pages/home';
+// Pages
+import { Home } from './pages/Home';
 import { Cart } from './pages/Cart';
+import { Product } from './pages/Products';
+import { ProductList } from './pages/Products';
 
 function App() {
 
@@ -14,6 +17,8 @@ function App() {
       <Route path="/" element={<Layout />}>
         <Route index element={<Home />} />
         <Route path="cart" element={<Cart />} />
+        <Route path="/products" element={<ProductList />}/>
+        <Route path="/products/:id" element={<Product />} />
       </Route>
     </Routes>
   )

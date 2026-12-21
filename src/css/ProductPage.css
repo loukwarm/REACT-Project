@@ -1,0 +1,10 @@
+
+#product {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+#product > div {
+    width: 50%;
+}

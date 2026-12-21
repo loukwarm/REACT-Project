@@ -1,0 +1,13 @@
+.product {
+    text-align: center;
+    background-color: gray;
+    margin: 5px;
+}
+
+img {
+    width: 40%;
+}
+
+#products {
+    display: flex;
+}
