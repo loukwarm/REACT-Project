@@ -36,7 +36,7 @@
     "sellers": {
         "444333222": {
             "name": "test seller",
-            "icon": "/products/placeholder.jpg",
+            "icon": "/products/test.jpg",
             "bio": "we sell things!",
             "date": "12/03/1995"
         },

@@ -28,6 +28,25 @@ export function RenderProducts() {
     );
 }
 
+export function RenderSpecificProducts( products: object) {
+    return (
+    <>
+    <div id="products">
+        {Object.entries(products).map(([id, product]) => (
+            <div className="product">
+                <Link to={"/products/" + id}>
+                    <img src={product.icon} />
+                    <h3>{product.name}</h3>
+                </Link>
+                <h3>{product.price}</h3>
+                <button onClick={() => addProduct(Number(id))}>Add to cart</button>
+            </div>
+        ))}
+    </div>
+    </>
+    );
+}
+
 export function RenderSellers() {
     return (
     <>

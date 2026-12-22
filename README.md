@@ -7,3 +7,6 @@ you just need to initialize NPM i believe.
 # Deployment
 i still don't know how to deploy NPM projects on git.
 i'm a vanilla JS type of person.
+
+# AI use
+I'm firmly against using AI in projects. Personal or otherwise.

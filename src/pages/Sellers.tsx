@@ -1,6 +1,6 @@
 
 import { getSeller } from "../components/data";
-import { RenderSellers } from "../components/Lists"
+import { RenderSellers, RenderSpecificProducts } from "../components/Lists"
 
 import { useParams } from "react-router-dom";
 
@@ -20,6 +20,7 @@ export function Seller() {
                     <p>{seller?.bio}</p>
                 </div>
             </div>
+            <RenderSpecificProducts />
         </>
     );
 }
