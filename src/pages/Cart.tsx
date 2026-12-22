@@ -24,12 +24,13 @@ import { useState } from "react";
 // SEED THING TAKEN FROM STACKOVERFLOW: https://stackoverflow.com/a/72359516
 
 function RenderCart() {
+    // i wanted the state to just work but i was not as lucky, so now i use this seed thing that refreshes the cart when i need it to.
     const [cart, setCart] = useState(get_cart())
     const [seed, setSeed] = useState(1);
     const reset = () => {
         setSeed(Math.random());
     }
-    
+
     return (
         <>
             {Object.entries(cart).map(([id, count]) => {

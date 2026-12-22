@@ -1,6 +1,10 @@
 
 import { RenderProducts } from "../components/Lists";
 
+// React is cool. I like modularity. I think react has it's uses.
+// I do not like React.
+
+
 export function Home() {
 return (
     <>

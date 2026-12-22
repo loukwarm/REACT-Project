@@ -5,6 +5,9 @@ import data from "../static data/data.json"
 import { Link } from "react-router";
 import { add_item } from './cart';
 
+// this is the rendering list.
+// I originally intended for the project to have sorting by category and a similar product list on product pages. as of now they don't exist.
+
 
 export function RenderProducts() {
     return (

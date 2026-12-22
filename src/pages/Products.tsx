@@ -8,6 +8,10 @@ import { getProduct, getSeller } from "../components/data";
 import { Navigate } from "react-router";
 import { add_item } from "../components/cart";
 
+// This page and the page for the sellers could probably be in the same script. They use very similar code.
+// I however did not think of this, and do not wish to test the fates by merging them.
+
+
 export function Product() {
     const { id } = useParams();
 
