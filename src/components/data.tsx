@@ -1,8 +1,8 @@
 
 import data from "../static data/data.json"
 
-export {getProduct, getProductsInCategory}
-export { getSellers }
+export { getProduct, getProductsInCategory }
+export { getSeller, getSellers }
 
 
 function getProduct(id: number) {
@@ -17,6 +17,15 @@ function getProduct(id: number) {
 
 function getProductsInCategory(category: String) {
     return Object.entries(data.products).filter((item) => item[1].category.toLowerCase === category.toLowerCase);
+}
+
+function getSeller(id: number) {
+    const array = Object.entries(data.sellers).find((item) => Number(item[0]) === Number(id));
+    const seller = array?.[1]; 
+    if (seller){
+        return array
+    }
+    console.error("couldn't find selller with ID: " + id)
 }
 
 function getSellers() {

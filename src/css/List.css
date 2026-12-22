@@ -5,6 +5,12 @@
     width: 200px;
 }
 
+.seller {
+    text-align: center;
+    margin: 5px;
+    width: 400px;
+}
+
 img {
     width: 70%;
 }
