@@ -1,0 +1,14 @@
+.product {
+    text-align: center;
+    border: 2px black inset;
+    margin: 5px;
+    width: 200px;
+}
+
+img {
+    width: 70%;
+}
+
+#products, #sellers {
+    display: flex;
+}

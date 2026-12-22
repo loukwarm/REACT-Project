@@ -1,10 +1,11 @@
 
-import { RenderProducts } from "../components/product_list";
+import { RenderProducts } from "../components/Lists";
 
 export function Home() {
 return (
     <>
-        <h1>Home Page</h1>
+        <h1>Shopping Website</h1>
+        <h2 style={{paddingLeft: 20 + 'px', color: 'gray', }}><em>Shopping Made Hard</em></h2>
         <RenderProducts />
     </>
 );

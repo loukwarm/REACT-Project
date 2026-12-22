@@ -1,0 +1,47 @@
+
+import '../css/List.css'
+
+import data from "../static data/data.json"
+import { Link } from "react-router";
+
+
+export function RenderProducts() {
+    return (
+    <>
+    <div id="products">
+        {Object.entries(data.products).map(([id, product]) => (
+            <div className="product">
+                <Link to={"/products/" + id}>
+                    <img src={product.icon} />
+                    <h2>{product.name}</h2>
+                </Link>
+                <h3>{product.price}</h3>
+                <button onClick={addProduct(Number(id))}>Add to cart</button>
+            </div>
+        ))}
+    </div>
+    </>
+    );
+}
+
+export function RenderSellers() {
+    return (
+    <>
+    <div id="sellers">
+        {Object.entries(data.sellers).map(([id, seller]) => (
+            <div className="seller">
+                <Link to={"/sellers/" + id}>
+                    <img src={seller.icon} />
+                    <h2>{seller.name}</h2>
+                </Link>
+                <h3>{seller.date}</h3>
+            </div>
+        ))}
+    </div>
+    </>
+    );
+}
+
+function addProduct(id: number) {
+
+}

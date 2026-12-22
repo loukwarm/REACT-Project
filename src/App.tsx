@@ -7,8 +7,9 @@ import { NavLink } from 'react-router';
 // Pages
 import { Home } from './pages/Home';
 import { Cart } from './pages/Cart';
-import { Product } from './pages/Products';
-import { ProductList } from './pages/Products';
+import { Product, ProductList } from './pages/Products';
+import { SellerList, Seller } from "./pages/Sellers"
+
 
 function App() {
 
@@ -19,6 +20,8 @@ function App() {
         <Route path="cart" element={<Cart />} />
         <Route path="/products" element={<ProductList />}/>
         <Route path="/products/:id" element={<Product />} />
+        <Route path="/sellers" element={<SellerList />}/>
+        <Route path="/sellers/:id" element={<Seller />} />
       </Route>
     </Routes>
   )
@@ -29,7 +32,11 @@ return (
 <>
 <nav>
   <div>
-    <NavLink to="/" end>Home</NavLink>
+    <NavLink to="/" end>Shopping Website</NavLink>
+  </div>
+  <div>
+    <NavLink to="/products" end>Products</NavLink>
+    <NavLink to="/sellers" end>Sellers</NavLink>
   </div>
   <div>
     <NavLink to="/cart" end>Cart</NavLink>
