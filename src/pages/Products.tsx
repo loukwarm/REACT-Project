@@ -16,7 +16,7 @@ export function Product() {
     if (!array) {
     return <Navigate to="/products" replace />;
     }
-    const seller = getSeller(Number(id))?.[1]
+    const seller = getSeller(Number(product?.seller))?.[1]
 
     return (
         <>

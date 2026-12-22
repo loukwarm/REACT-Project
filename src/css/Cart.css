@@ -15,9 +15,6 @@
     background-color: rgb(236, 236, 241);
     margin: 20px;
 }
-.cartProduct img {
-    width: 10%;
-}
 
 #cartPage {
     display: flex;

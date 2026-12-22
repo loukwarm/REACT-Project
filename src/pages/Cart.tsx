@@ -29,7 +29,7 @@ function RenderCart() {
     const reset = () => {
         setSeed(Math.random());
     }
-
+    
     return (
         <>
             {Object.entries(cart).map(([id, count]) => {

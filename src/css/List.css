@@ -3,16 +3,19 @@
     margin: 5px;
     width: 200px;
     background-color: rgb(236, 236, 241);
+    overflow: hidden;
+    min-width: 200px;
 }
 
 .seller {
     text-align: center;
     margin: 5px;
     width: 400px;
+    overflow: hidden;
 }
 
 img {
-    width: 70%;
+    height: 200px;
 }
 
 #products, #sellers {

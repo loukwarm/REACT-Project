@@ -14,7 +14,7 @@ export function RenderProducts() {
             <div className="product">
                 <Link to={"/products/" + id}>
                     <img src={product.icon} />
-                    <h2>{product.name}</h2>
+                    <h3>{product.name}</h3>
                 </Link>
                 <h3>{product.price}</h3>
                 <button onClick={() => addProduct(Number(id))}>Add to cart</button>
