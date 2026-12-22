@@ -5,6 +5,10 @@ import App from './App.tsx'
 
 import { BrowserRouter } from "react-router-dom";
 import { ScrollToTop } from './components/scrollToTop';
+import { init_cart } from './components/cart.tsx';
+
+
+init_cart()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

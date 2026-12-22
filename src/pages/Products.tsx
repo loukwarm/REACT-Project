@@ -3,9 +3,10 @@ import "../css/ProductPage.css"
 
 import { useParams } from "react-router";
 import { Link } from "react-router";
-import { getProduct } from "../components/data";
+import { getProduct, getSeller } from "../components/data";
 
 import { Navigate } from "react-router";
+import { add_item } from "../components/cart";
 
 export function Product() {
     const { id } = useParams();
@@ -15,6 +16,7 @@ export function Product() {
     if (!array) {
     return <Navigate to="/products" replace />;
     }
+    const seller = getSeller(Number(id))?.[1]
 
     return (
         <>
@@ -25,9 +27,9 @@ export function Product() {
                 </div>
                 <div>
                     <h1>{product?.name}</h1>
-                    <Link to={"/sellers/" + product?.seller}>SELLER NAME</Link>
+                    <Link to={"/sellers/" + product?.seller}>{seller?.name}</Link>
                     <h2>{product?.price}</h2>
-                    <button>Add to cart</button>
+                    <button onClick={() => add_item(Number(id))}>Add to cart</button>
                     <p>{product?.info}</p>
                 </div>
             </div>

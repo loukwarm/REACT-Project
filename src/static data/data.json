@@ -1,27 +1,49 @@
 {
     "products": {
-        "1": {
+        "247473": {
             "seller": 1,
             "name": "test product",
-            "icon": "/products/placeholder.jpg",
+            "icon": "/products/test.jpg",
             "info": "state of the art product",
             "category": "Household",
             "price": 20.99
         },
-        "2": {
-            "seller": 1,
-            "name": "free product",
+        "4345664": {
+            "seller": 2,
+            "name": "Premium Ketchup",
             "icon": "/products/placeholder.jpg",
-            "info": "not actually free*",
+            "info": "Meets all your flavourful and colourful condiment dreams!",
             "category": "Household",
             "price": 12.99
+        },
+        "6573123": {
+            "seller": 2,
+            "name": "Medium Ketchup",
+            "icon": "/products/placeholder.jpg",
+            "info": "Your run of the mill standard grade ketchup!",
+            "category": "Household",
+            "price": 2.99
+        },
+        "5466382": {
+            "seller": 2,
+            "name": "Mustard.",
+            "icon": "/products/mustard.jpg",
+            "info": "It's mustard.",
+            "category": "Household",
+            "price": 2.99
         }
     },
     "sellers": {
-        "1": {
+        "444333222": {
             "name": "test seller",
             "icon": "/products/placeholder.jpg",
             "bio": "we sell things!",
+            "date": "12/03/1995"
+        },
+        "946463": {
+            "name": "ketchup unlimited LTD",
+            "icon": "/products/placeholder.jpg",
+            "bio": "Buy our fine ketchups and condiments!",
             "date": "12/03/1995"
         }
     }

@@ -3,6 +3,7 @@ import '../css/List.css'
 
 import data from "../static data/data.json"
 import { Link } from "react-router";
+import { add_item } from './cart';
 
 
 export function RenderProducts() {
@@ -16,7 +17,7 @@ export function RenderProducts() {
                     <h2>{product.name}</h2>
                 </Link>
                 <h3>{product.price}</h3>
-                <button onClick={addProduct(Number(id))}>Add to cart</button>
+                <button onClick={() => addProduct(Number(id))}>Add to cart</button>
             </div>
         ))}
     </div>
@@ -43,5 +44,5 @@ export function RenderSellers() {
 }
 
 function addProduct(id: number) {
-
+    add_item(id)
 }
