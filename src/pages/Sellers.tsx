@@ -17,6 +17,7 @@ export function Seller() {
                 </div>
                 <div>
                     <h1>{seller?.name}</h1>
+                    <h3>{seller?.date}</h3>
                     <p>{seller?.bio}</p>
                 </div>
             </div>
